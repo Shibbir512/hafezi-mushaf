@@ -1426,9 +1426,9 @@ export function MushafPage() {
                   ) : null}
                   {/* 4 Symmetrical Arabesque Corner Motifs anchored inside the inner frame */}
                   <picture className="contents">
-                    <source srcSet="/assets/mushaf/corner-motif.webp" type="image/webp" />
+                    <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.webp`} type="image/webp" />
                     <img
-                      src="/assets/mushaf/corner-motif.png"
+                      src={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.png`}
                       alt=""
                       aria-hidden="true"
                       decoding="async"
@@ -1436,9 +1436,9 @@ export function MushafPage() {
                     />
                   </picture>
                   <picture className="contents">
-                    <source srcSet="/assets/mushaf/corner-motif.webp" type="image/webp" />
+                    <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.webp`} type="image/webp" />
                     <img
-                      src="/assets/mushaf/corner-motif.png"
+                      src={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.png`}
                       alt=""
                       aria-hidden="true"
                       decoding="async"
@@ -1447,9 +1447,9 @@ export function MushafPage() {
                     />
                   </picture>
                   <picture className="contents">
-                    <source srcSet="/assets/mushaf/corner-motif.webp" type="image/webp" />
+                    <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.webp`} type="image/webp" />
                     <img
-                      src="/assets/mushaf/corner-motif.png"
+                      src={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.png`}
                       alt=""
                       aria-hidden="true"
                       decoding="async"
@@ -1458,9 +1458,9 @@ export function MushafPage() {
                     />
                   </picture>
                   <picture className="contents">
-                    <source srcSet="/assets/mushaf/corner-motif.webp" type="image/webp" />
+                    <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.webp`} type="image/webp" />
                     <img
-                      src="/assets/mushaf/corner-motif.png"
+                      src={`${import.meta.env.BASE_URL}assets/mushaf/corner-motif.png`}
                       alt=""
                       aria-hidden="true"
                       decoding="async"

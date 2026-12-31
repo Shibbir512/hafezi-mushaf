@@ -21,9 +21,9 @@ export const BismillahDivider = memo(function BismillahDivider({
       aria-label={text}
     >
       <picture className="contents">
-        <source srcSet="/assets/mushaf/bismillah-wing.webp" type="image/webp" />
+        <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/bismillah-wing.webp`} type="image/webp" />
         <img
-          src="/assets/mushaf/bismillah-wing.png"
+          src={`${import.meta.env.BASE_URL}assets/mushaf/bismillah-wing.png`}
           alt=""
           aria-hidden="true"
           decoding="async"
@@ -38,9 +38,9 @@ export const BismillahDivider = memo(function BismillahDivider({
         {text}
       </span>
       <picture className="contents">
-        <source srcSet="/assets/mushaf/bismillah-wing.webp" type="image/webp" />
+        <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/bismillah-wing.webp`} type="image/webp" />
         <img
-          src="/assets/mushaf/bismillah-wing.png"
+          src={`${import.meta.env.BASE_URL}assets/mushaf/bismillah-wing.png`}
           alt=""
           aria-hidden="true"
           decoding="async"

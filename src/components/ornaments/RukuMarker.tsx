@@ -23,9 +23,9 @@ export const RukuMarker = memo(function RukuMarker({
       aria-label={label ?? `রুকু ${rukuNumber}`}
     >
       <picture className="contents">
-        <source srcSet="/assets/mushaf/ruku-marker.webp" type="image/webp" />
+        <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/ruku-marker.webp`} type="image/webp" />
         <img
-          src="/assets/mushaf/ruku-marker.png"
+          src={`${import.meta.env.BASE_URL}assets/mushaf/ruku-marker.png`}
           alt=""
           aria-hidden="true"
           decoding="async"

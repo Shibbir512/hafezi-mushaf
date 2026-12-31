@@ -32,9 +32,9 @@ export const AyahRosette = memo(function AyahRosette({
       title={`আয়াত ${ayahNumber}`}
     >
       <picture className="contents">
-        <source srcSet="/assets/mushaf/ayah-rosette.webp" type="image/webp" />
+        <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/ayah-rosette.webp`} type="image/webp" />
         <img
-          src="/assets/mushaf/ayah-rosette.png"
+          src={`${import.meta.env.BASE_URL}assets/mushaf/ayah-rosette.png`}
           alt=""
           aria-hidden="true"
           decoding="async"

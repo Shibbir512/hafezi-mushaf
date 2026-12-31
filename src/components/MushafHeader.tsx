@@ -267,9 +267,9 @@ export const MushafHeader = memo(function MushafHeader({
         aria-label={`${formatParaPage(paraNumber, pageInPara, pageInParaLabel)} — দ্রুত যেতে ট্যাপ করুন`}
       >
         <picture className="contents">
-          <source srcSet="/assets/mushaf/para-badge-frame.webp" type="image/webp" />
+          <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/para-badge-frame.webp`} type="image/webp" />
           <img
-            src="/assets/mushaf/para-badge-frame.png"
+            src={`${import.meta.env.BASE_URL}assets/mushaf/para-badge-frame.png`}
             alt=""
             aria-hidden="true"
             decoding="async"

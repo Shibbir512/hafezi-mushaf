@@ -30,9 +30,9 @@ export const SurahCartouche = memo(function SurahCartouche({
     >
       <div className="relative flex w-full items-center justify-center aspect-[4/1] max-h-[64px] sm:max-h-[84px]">
         <picture className="contents">
-          <source srcSet="/assets/mushaf/surah-cartouche.webp" type="image/webp" />
+          <source srcSet={`${import.meta.env.BASE_URL}assets/mushaf/surah-cartouche.webp`} type="image/webp" />
           <img
-            src="/assets/mushaf/surah-cartouche.png"
+            src={`${import.meta.env.BASE_URL}assets/mushaf/surah-cartouche.png`}
             alt=""
             aria-hidden="true"
             decoding="async"

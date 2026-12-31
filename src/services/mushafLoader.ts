@@ -7,7 +7,7 @@ import type {
   MushafSurahInfo,
 } from '../types/mushaf';
 
-const BASE_PATH = '/data/mushaf';
+const BASE_PATH = `${import.meta.env.BASE_URL}data/mushaf`;
 const CACHE_NAME = 'mushaf-data-chunks-v2';
 
 let manifestCache: MushafIndexManifest | null = null;

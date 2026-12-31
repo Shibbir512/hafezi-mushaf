@@ -6,7 +6,7 @@ import type {
   MutashabihatRangePair,
 } from '../types/mushaf';
 
-const BASE_PATH = '/data/mutashabihat';
+const BASE_PATH = `${import.meta.env.BASE_URL}data/mutashabihat`;
 const CACHE_NAME = 'mutashabihat-chunks-v2';
 
 let indexCache: MutashabihatIndexManifest | null = null;

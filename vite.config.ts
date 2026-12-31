@@ -1,9 +1,14 @@
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
-export default defineConfig({
+export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, '.', 'VITE_');
+  const base = env.VITE_BASE || '/hafezi-mushaf/';
+
+  return {
+  base,
   plugins: [
     react(),
     tailwindcss(),
@@ -30,17 +35,17 @@ export default defineConfig({
         background_color: '#F8FAFC',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/',
-        scope: '/',
+        start_url: './',
+        scope: './',
         icons: [
           {
-            src: '/icons/icon-192.png',
+            src: 'icons/icon-192.png',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'any maskable',
           },
           {
-            src: '/icons/icon-512.png',
+            src: 'icons/icon-512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any maskable',
@@ -51,7 +56,7 @@ export default defineConfig({
         // Precache app shell, fonts, WebP ornaments, and icons ONLY (excludes ~32MB raw fallback PNGs & data chunks)
         globPatterns: ['**/*.{js,css,html,woff2,svg}'],
         globIgnores: ['**/data/**', '**/assets/mushaf/*.png'],
-        navigateFallback: '/index.html',
+        navigateFallback: 'index.html',
         runtimeCaching: [
           {
             // External CDN study APIs (translations & tafsirs) — matched BEFORE local data rule
@@ -138,4 +143,5 @@ export default defineConfig({
       'Cache-Control': 'no-store',
     },
   },
+  };
 });
