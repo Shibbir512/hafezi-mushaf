@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="72" viewBox="0 0 520 72" fill="none">
+  <!-- Outer scalloped double-ogee Surah cartouche -->
+  <path d="M40 7H226C236 7 244 2.5 260 2C276 2.5 284 7 294 7H480C488 7 492 14 496.5 20.5C501.5 27.5 510 32 517 36C510 40 501.5 44.5 496.5 51.5C492 58 488 65 480 65H294C284 65 276 69.5 260 70C244 69.5 236 65 226 65H40C32 65 28 58 23.5 51.5C18.5 44.5 10 40 3 36C10 32 18.5 27.5 23.5 20.5C28 14 32 7 40 7Z" fill="#0F5C7A" stroke="#14B8A6" stroke-width="1.35"/>
+  <!-- Inner fine parallel filigree border -->
+  <path d="M44 11.5H228C238 11.5 246 7.5 260 6.5C274 7.5 282 11.5 292 11.5H476C482.5 11.5 485.8 17.5 489.8 23C494 28.8 500.5 32.8 506 36C500.5 39.2 494 43.2 489.8 49C485.8 54.5 482.5 60.5 476 60.5H292C282 60.5 274 64.5 260 65.5C246 64.5 238 60.5 228 60.5H44C37.5 60.5 34.2 54.5 30.2 49C26 43.2 19.5 39.2 14 36C19.5 32.8 26 28.8 30.2 23C34.2 17.5 37.5 11.5 44 11.5Z" stroke="#14B8A6" stroke-width="0.75" stroke-opacity="0.75"/>
+  <!-- Crown center diamonds -->
+  <path d="M260 2.5L265 6.5L260 10.5L255 6.5Z" fill="#14B8A6"/>
+  <path d="M260 61.5L265 65.5L260 69.5L255 65.5Z" fill="#14B8A6"/>
+  <!-- Vertical double gates separating title plaque from ornate side medallions -->
+  <path d="M96 12C92 20 92 52 96 60" stroke="#14B8A6" stroke-width="0.85" stroke-opacity="0.65"/>
+  <path d="M101 15C98 22 98 50 101 57" stroke="#5F9EA0" stroke-width="0.5" stroke-opacity="0.5"/>
+  <path d="M424 12C428 20 428 52 424 60" stroke="#14B8A6" stroke-width="0.85" stroke-opacity="0.65"/>
+  <path d="M419 15C422 22 422 50 419 57" stroke="#5F9EA0" stroke-width="0.5" stroke-opacity="0.5"/>
+  <!-- Left multi-layered circular arabesque medallion -->
+  <g transform="translate(59 36)">
+    <circle r="19" fill="#0B465E" stroke="#14B8A6" stroke-width="0.9"/>
+    <circle r="15.5" stroke="#5F9EA0" stroke-width="0.6" stroke-dasharray="2 2"/>
+    <path d="M0 -13.5L3.4 -4.5L13.5 0L4.5 3.4L0 13.5L-3.4 4.5L-13.5 0L-4.5 -3.4Z" fill="#14B8A6" fill-opacity="0.24" stroke="#14B8A6" stroke-width="0.8"/>
+    <path d="M0 -9L2.5 -2.5L9 0L2.5 2.5L0 9L-2.5 2.5L-9 0L-2.5 -2.5Z" fill="#14B8A6" fill-opacity="0.35" stroke="#FFFFFF" stroke-width="0.5" stroke-opacity="0.7"/>
+    <circle r="2.2" fill="#FFFFFF"/>
+  </g>
+  <!-- Right multi-layered circular arabesque medallion -->
+  <g transform="translate(461 36)">
+    <circle r="19" fill="#0B465E" stroke="#14B8A6" stroke-width="0.9"/>
+    <circle r="15.5" stroke="#5F9EA0" stroke-width="0.6" stroke-dasharray="2 2"/>
+    <path d="M0 -13.5L3.4 -4.5L13.5 0L4.5 3.4L0 13.5L-3.4 4.5L-13.5 0L-4.5 -3.4Z" fill="#14B8A6" fill-opacity="0.24" stroke="#14B8A6" stroke-width="0.8"/>
+    <path d="M0 -9L2.5 -2.5L9 0L2.5 2.5L0 9L-2.5 2.5L-9 0L-2.5 -2.5Z" fill="#14B8A6" fill-opacity="0.35" stroke="#FFFFFF" stroke-width="0.5" stroke-opacity="0.7"/>
+    <circle r="2.2" fill="#FFFFFF"/>
+  </g>
+  <!-- Inner flanking diamond & filigree beads -->
+  <path d="M118 36L124 31L130 36L124 41Z" fill="#14B8A6" fill-opacity="0.3" stroke="#14B8A6" stroke-width="0.85"/>
+  <circle cx="124" cy="36" r="1.4" fill="#FFFFFF"/>
+  <circle cx="137" cy="36" r="1.2" fill="#5F9EA0"/>
+  <path d="M390 36L396 31L402 36L396 41Z" fill="#14B8A6" fill-opacity="0.3" stroke="#14B8A6" stroke-width="0.85"/>
+  <circle cx="396" cy="36" r="1.4" fill="#FFFFFF"/>
+  <circle cx="383" cy="36" r="1.2" fill="#5F9EA0"/>
+</svg>

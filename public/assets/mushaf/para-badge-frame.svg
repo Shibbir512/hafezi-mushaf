@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="46" viewBox="0 0 210 46" fill="none">
+  <!-- Outer scalloped pointed cartouche -->
+  <path d="M27 7H87C93 7 96.5 3.6 105 1.8C113.5 3.6 117 7 123 7H183C190 7 193 13 197.5 17.5C201 20.8 205 22 208 23C205 24 201 25.2 197.5 28.5C193 33 190 39 183 39H123C117 39 113.5 42.4 105 44.2C96.5 42.4 93 39 87 39H27C20 39 17 33 12.5 28.5C9 25.2 5 24 2 23C5 22 9 20.8 12.5 17.5C17 13 20 7 27 7Z" fill="#0F5C7A" stroke="#14B8A6" stroke-width="1.2"/>
+  <!-- Inner double hairline frame -->
+  <path d="M30 10.5H89C94.5 10.5 98 7.5 105 5.6C112 7.5 115.5 10.5 121 10.5H180C185.8 10.5 188.5 15.2 192.2 19C195 21.5 198 22.3 200.5 23C198 23.7 195 24.5 192.2 27C188.5 30.8 185.8 35.5 180 35.5H121C115.5 35.5 112 38.5 105 40.4C98 38.5 94.5 35.5 89 35.5H30C24.2 35.5 21.5 30.8 17.8 27C15 24.5 12 23.7 9.5 23C12 22.3 15 21.5 17.8 19C21.5 15.2 24.2 10.5 30 10.5Z" stroke="#14B8A6" stroke-width="0.65" stroke-opacity="0.72"/>
+  <!-- Left floral tip rosette -->
+  <g transform="translate(24 23)">
+    <circle r="6" stroke="#14B8A6" stroke-width="0.65" stroke-opacity="0.7"/>
+    <path d="M0 -4.5L1.3 -1.3L4.5 0L1.3 1.3L0 4.5L-1.3 1.3L-4.5 0L-1.3 -1.3Z" fill="#14B8A6" fill-opacity="0.35" stroke="#14B8A6" stroke-width="0.5"/>
+    <circle r="1.2" fill="#FFFFFF"/>
+  </g>
+  <!-- Right floral tip rosette -->
+  <g transform="translate(186 23)">
+    <circle r="6" stroke="#14B8A6" stroke-width="0.65" stroke-opacity="0.7"/>
+    <path d="M0 -4.5L1.3 -1.3L4.5 0L1.3 1.3L0 4.5L-1.3 1.3L-4.5 0L-1.3 -1.3Z" fill="#14B8A6" fill-opacity="0.35" stroke="#14B8A6" stroke-width="0.5"/>
+    <circle r="1.2" fill="#FFFFFF"/>
+  </g>
+  <!-- Top & bottom crest diamonds -->
+  <path d="M105 2.5L107.8 5.2L105 7.8L102.2 5.2Z" fill="#14B8A6"/>
+  <path d="M105 38.2L107.8 40.8L105 43.5L102.2 40.8Z" fill="#14B8A6"/>
+  <circle cx="96.5" cy="7" r="0.9" fill="#5F9EA0"/>
+  <circle cx="113.5" cy="7" r="0.9" fill="#5F9EA0"/>
+  <circle cx="96.5" cy="39" r="0.9" fill="#5F9EA0"/>
+  <circle cx="113.5" cy="39" r="0.9" fill="#5F9EA0"/>
+</svg>
